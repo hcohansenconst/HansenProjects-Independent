@@ -1,6 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
+import { getContactHref } from "@/lib/contactLink";
 
 export default function PortfolioBanner() {
   const { content } = useContent();
@@ -19,7 +20,7 @@ export default function PortfolioBanner() {
         </div>
 
         <a
-          href={banner.buttonLink || "#kontak-kami"}
+          href={getContactHref(banner.buttonLink)}
           className="bg-[#dbae6b] text-[#002044] hover:bg-white px-8 py-3.5 font-bold text-xs uppercase tracking-wider transition-colors shrink-0 shadow-lg rounded-sm"
         >
           {banner.buttonText} &rarr;

@@ -240,10 +240,10 @@ export const initialContent: SiteContent = {
       { label: "Layanan", url: "/layanan" },
       { label: "Portofolio", url: "/portofolio" },
       { label: "Artikel", url: "/artikel" },
-      { label: "Kontak", url: "#kontak-kami" },
+      { label: "Kontak", url: "/kontak#kontak-kami" },
     ],
     contactButtonText: "HUBUNGI KAMI",
-    contactButtonUrl: "#kontak-kami",
+    contactButtonUrl: "/kontak#kontak-kami",
   },
   home: {
     hero: {
@@ -449,7 +449,7 @@ export const initialContent: SiteContent = {
       subtitle:
         "Konsultasikan kebutuhan interior dan custom furniture Anda bersama tim konsultan kami sekarang.",
       buttonText: "HUBUNGI KAMI SEKARANG",
-      buttonLink: "#kontak-kami",
+      buttonLink: "/kontak#kontak-kami",
       bgImage: "/background.jpg",
     },
     faq: {
@@ -503,7 +503,7 @@ export const initialContent: SiteContent = {
       subtitle:
         "Dapatkan penawaran terbaik dan konsultasi gratis dengan ahli kami.",
       buttonText: "KONSULTASI GRATIS",
-      buttonLink: "#kontak-kami",
+      buttonLink: "/kontak#kontak-kami",
     },
   },
   layananPage: {
@@ -696,7 +696,7 @@ export const initialContent: SiteContent = {
       subtitle:
         "Diskusikan proyek Anda dengan tim profesional Hansen Projects.",
       buttonText: "KONSULTASI SEKARANG",
-      buttonLink: "#kontak-kami",
+      buttonLink: "/kontak#kontak-kami",
     },
   },
   tentangKamiPage: {

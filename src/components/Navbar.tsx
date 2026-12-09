@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { FiSearch } from "react-icons/fi";
 import Link from "next/link";
 import { useContent } from "@/context/ContentContext";
+import { getContactHref } from "@/lib/contactLink";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -66,7 +67,7 @@ export default function Navbar() {
             <FiSearch className="text-lg" />
           </button>
           <a
-            href={branding.contactButtonUrl || "#kontak-kami"}
+            href={getContactHref(branding.contactButtonUrl)}
             className="hidden md:block border border-primary text-primary hover:bg-primary hover:text-background px-4 py-2 text-xs font-bold transition-colors"
           >
             {branding.contactButtonText || "HUBUNGI KAMI"}

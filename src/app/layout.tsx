@@ -93,24 +93,24 @@ export const metadata: Metadata = {
 
 import { getSiteContent } from "@/lib/getContent";
 
+// Public pages use repository content that changes only through deployments.
+// Generate them at build time instead of invoking a server function per visit.
+export const dynamic = "force-static";
+
 export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   const content = await getSiteContent();
-  const publicContent = {
-    ...content,
-    articles: (content.articles || []).filter((article) => article.status === "published"),
-  };
 
   return (
     <html lang="id" className={`${cormorant.variable} ${poppins.variable} h-full antialiased`}>
       <head>
-        <StructuredData type="all" />
+        <StructuredData type="business" />
       </head>
       <body className="min-h-full flex flex-col font-sans">
-        <ContentProvider initialData={publicContent}>
+        <ContentProvider initialData={content}>
           {children}
           <WhatsAppButton />
         </ContentProvider>

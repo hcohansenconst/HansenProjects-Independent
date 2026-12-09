@@ -1,6 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
+import { getContactHref } from "@/lib/contactLink";
 
 export default function CTA() {
   const { content } = useContent();
@@ -19,7 +20,7 @@ export default function CTA() {
         </div>
 
         <a
-          href={cta.buttonLink || "#kontak-kami"}
+          href={getContactHref(cta.buttonLink)}
           className="bg-[#dbae6b] text-[#002044] hover:bg-white px-8 py-3.5 font-bold text-xs uppercase tracking-wider transition-colors shrink-0 shadow-lg rounded-sm"
         >
           {cta.buttonText} &rarr;
