@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { FiSearch } from "react-icons/fi";
 import Link from "next/link";
 import { useContent } from "@/context/ContentContext";
+import ResponsiveImage from "./ResponsiveImage";
 import { getContactHref } from "@/lib/contactLink";
 
 export default function Navbar() {
@@ -35,10 +36,14 @@ export default function Navbar() {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
           {/* Logo Hansen Image */}
-          <img
+          <ResponsiveImage
             src={logoSrc}
             alt={`${branding.siteName} Logo`}
             className="h-9 w-auto object-contain brightness-0 invert transition-opacity group-hover:opacity-90"
+            width={441}
+            height={483}
+            sizes="33px"
+            loading="eager"
           />
           <div className="flex flex-col">
             <span className="text-2xl font-bold tracking-widest text-primary uppercase leading-none font-serif">

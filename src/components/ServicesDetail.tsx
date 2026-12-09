@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 import { FiArrowRight } from "react-icons/fi";
 
 export default function ServicesDetail() {
@@ -43,12 +43,11 @@ export default function ServicesDetail() {
             <div key={idx} className="flex flex-col group">
               {/* Card Image */}
               <div className="relative h-60 md:h-64 w-full overflow-hidden rounded-sm mb-6 bg-gray-100">
-                <Image
+                <ResponsiveImage
                   src={service.image || "/services/furniture.jpg"}
                   alt={service.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  quality={75}
+                  sizes="(max-width: 767px) calc(100vw - 3rem), (max-width: 1023px) calc(50vw - 40px), (max-width: 1439px) calc(33.333vw - 48px), 419px"
                   unoptimized={service.image?.startsWith("data:") || service.image?.startsWith("http://") || service.image?.startsWith("https://")}
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />

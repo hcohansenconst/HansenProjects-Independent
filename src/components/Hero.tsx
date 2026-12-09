@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 import {
   FiUsers,
   FiShield,
@@ -17,13 +17,12 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {hero.bgImage && (
-          <Image
+          <ResponsiveImage
             src={hero.bgImage}
             alt=""
             fill
             priority
             sizes="100vw"
-            quality={75}
             unoptimized={hero.bgImage.startsWith("data:") || hero.bgImage.startsWith("http://") || hero.bgImage.startsWith("https://")}
             className="object-cover object-center"
           />

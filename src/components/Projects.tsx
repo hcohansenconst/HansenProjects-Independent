@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 import { useContent } from "@/context/ContentContext";
 import { FiArrowRight } from "react-icons/fi";
 
@@ -63,12 +63,11 @@ export default function Projects() {
               href="/portofolio"
               className="group relative h-[320px] lg:h-[400px] w-full overflow-hidden shadow-sm cursor-pointer block rounded-sm"
             >
-              <Image
+              <ResponsiveImage
                 src={project.image || "/projects/residential.jpg"}
                 alt={project.title}
                 fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                quality={75}
+                sizes="(max-width: 767px) calc(100vw - 3rem), (max-width: 1023px) calc(50vw - 36px), (max-width: 1439px) calc(25vw - 38px), 312px"
                 unoptimized={project.image?.startsWith("data:") || project.image?.startsWith("http://") || project.image?.startsWith("https://")}
                 className="object-cover group-hover:scale-110 transition-transform duration-700"
               />

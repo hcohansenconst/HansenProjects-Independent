@@ -1,0 +1,18 @@
+{
+  "/background.jpg": { "prefix": "background", "widths": [640, 960, 1024] },
+  "/logo-hansen.png": { "prefix": "logo-hansen", "widths": [96, 192, 384, 441], "lossless": true },
+  "/about/experience.jpg": { "prefix": "about-experience", "widths": [480, 768, 1024] },
+  "/projects/residential.jpg": { "prefix": "projects-residential", "widths": [480, 768, 1024] },
+  "/services/construction.jpg": { "prefix": "services-construction", "widths": [480, 768, 1024] },
+  "/services/fitout.jpg": { "prefix": "services-fitout", "widths": [480, 768, 1024] },
+  "/services/furniture.jpg": { "prefix": "services-furniture", "widths": [480, 768, 1024] },
+  "/services/interior.jpg": { "prefix": "services-interior", "widths": [480, 768, 1024] },
+  "/styles/industrial.jpg": { "prefix": "styles-industrial", "widths": [480, 768, 1024] },
+  "/styles/luxury.jpg": { "prefix": "styles-luxury", "widths": [480, 768, 1024] },
+  "/styles/minimalist.jpg": { "prefix": "styles-minimalist", "widths": [480, 768, 1024] },
+  "/styles/scandinavian.jpg": { "prefix": "styles-scandinavian", "widths": [480, 768, 1024] },
+  "/uploads/site/home-services-items-0-image-b3af3c174e61.webp": { "prefix": "home-services-0", "widths": [480, 768, 1024], "sourceWidth": 1200 },
+  "/uploads/site/home-services-items-1-image-0c830819f33e.webp": { "prefix": "home-services-1", "widths": [480, 768, 1024], "sourceWidth": 1200 },
+  "/uploads/site/home-services-items-2-image-96ede05f3bec.webp": { "prefix": "home-services-2", "widths": [480, 768, 1024], "sourceWidth": 1200 },
+  "/uploads/site/home-services-items-3-image-743e7bf28601.webp": { "prefix": "home-services-3", "widths": [480, 768, 1024], "sourceWidth": 1200 }
+}

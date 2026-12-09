@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function AboutExperience() {
   return (
@@ -6,10 +6,11 @@ export default function AboutExperience() {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         {/* Left Image */}
         <div className="relative h-[300px] lg:h-[500px] w-full order-2 lg:order-1">
-          <Image
+          <ResponsiveImage
             src="/about/experience.jpg"
             alt="Hansen Projects Worker"
             fill
+            sizes="(max-width: 1023px) calc(100vw - 3rem), (max-width: 1439px) calc(50vw - 80px), 620px"
             className="object-cover"
           />
         </div>
@@ -36,30 +37,30 @@ export default function AboutExperience() {
           </p>
 
           {/* Stats */}
-          <div className="grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
+          <div className="grid grid-cols-3 gap-2 pt-8 border-t border-gray-200 sm:gap-6">
             <div className="flex flex-col gap-2">
               <span className="text-[#dbae6b] text-4xl font-serif font-bold">
                 100+
               </span>
-              <span className="text-[#002044] text-xs font-medium">
+              <span className="break-words text-[#002044] text-xs font-medium sm:break-normal">
                 Proyek Selesai
               </span>
             </div>
 
-            <div className="flex flex-col gap-2 border-l border-gray-200 pl-6">
+            <div className="flex flex-col gap-2 border-l border-gray-200 pl-2 sm:pl-6">
               <span className="text-[#dbae6b] text-4xl font-serif font-bold">
                 5+
               </span>
-              <span className="text-[#002044] text-xs font-medium">
+              <span className="break-words text-[#002044] text-xs font-medium sm:break-normal">
                 Tahun Pengalaman
               </span>
             </div>
 
-            <div className="flex flex-col gap-2 border-l border-gray-200 pl-6">
+            <div className="flex flex-col gap-2 border-l border-gray-200 pl-2 sm:pl-6">
               <span className="text-[#dbae6b] text-4xl font-serif font-bold">
                 100%
               </span>
-              <span className="text-[#002044] text-xs font-medium">
+              <span className="break-words text-[#002044] text-xs font-medium sm:break-normal">
                 Komitmen untuk Kualitas
               </span>
             </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function Services() {
   const { content } = useContent();
@@ -39,12 +39,11 @@ export default function Services() {
               className="bg-white border border-gray-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col rounded-sm overflow-hidden"
             >
               <div className="relative h-48 w-full overflow-hidden bg-gray-100">
-                <Image
+                <ResponsiveImage
                   src={service.image || "/services/interior.jpg"}
                   alt={service.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  quality={75}
+                  sizes="(max-width: 767px) calc(100vw - 3rem), (max-width: 1023px) calc(50vw - 36px), (max-width: 1439px) calc(25vw - 38px), 312px"
                   unoptimized={service.image?.startsWith("data:") || service.image?.startsWith("http://") || service.image?.startsWith("https://")}
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />

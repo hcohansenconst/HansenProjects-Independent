@@ -43,11 +43,11 @@ export default function ContactSection() {
             {/* 4 Contact Items (2 Columns) */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8">
               {/* Item 1: Phone */}
-              <div className="flex items-center gap-5">
+              <div className="flex min-w-0 items-center gap-5">
                 <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#edd097] via-[#dbae6b] to-[#c2954e] text-[#002044] flex items-center justify-center shrink-0 shadow-md">
                   <FiPhone className="text-2xl" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <h3 className="text-lg font-bold text-[#002044]">
                     {contact.phone}
                   </h3>
@@ -58,12 +58,12 @@ export default function ContactSection() {
               </div>
 
               {/* Item 2: Email */}
-              <div className="flex items-center gap-5">
+              <div className="flex min-w-0 items-center gap-5">
                 <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#edd097] via-[#dbae6b] to-[#c2954e] text-[#002044] flex items-center justify-center shrink-0 shadow-md">
                   <FiMail className="text-2xl" />
                 </div>
-                <div>
-                  <h3 className="text-lg font-bold text-[#002044]">
+                <div className="min-w-0">
+                  <h3 className="break-words text-lg font-bold text-[#002044]">
                     {contact.email}
                   </h3>
                   <p className="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -73,11 +73,11 @@ export default function ContactSection() {
               </div>
 
               {/* Item 3: Location */}
-              <div className="flex items-center gap-5">
+              <div className="flex min-w-0 items-center gap-5">
                 <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#edd097] via-[#dbae6b] to-[#c2954e] text-[#002044] flex items-center justify-center shrink-0 shadow-md">
                   <FiMapPin className="text-2xl" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <h3 className="text-lg font-bold text-[#002044]">
                     {contact.address}
                   </h3>
@@ -88,11 +88,11 @@ export default function ContactSection() {
               </div>
 
               {/* Item 4: Instagram */}
-              <div className="flex items-center gap-5">
+              <div className="flex min-w-0 items-center gap-5">
                 <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#edd097] via-[#dbae6b] to-[#c2954e] text-[#002044] flex items-center justify-center shrink-0 shadow-md">
                   <FiInstagram className="text-2xl" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <h3 className="text-lg font-bold text-[#002044]">
                     {contact.instagram}
                   </h3>
@@ -106,7 +106,7 @@ export default function ContactSection() {
 
           {/* Right Column - Form Card */}
           <div className="lg:col-span-5 relative w-full">
-            <div className="absolute -inset-1 bg-gradient-to-b from-[#dbae6b]/50 to-transparent z-0 rounded-sm"></div>
+            <div className="absolute inset-y-1 inset-x-0 bg-gradient-to-b from-[#dbae6b]/50 to-transparent z-0 rounded-sm lg:-inset-1"></div>
 
             <div className="relative z-10 bg-[#002044] text-white p-6 lg:p-8 shadow-2xl rounded-sm">
               <div className="flex items-center gap-3 mb-3 justify-center">

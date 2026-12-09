@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 import { useContent } from "@/context/ContentContext";
 import { FiArrowRight, FiMapPin } from "react-icons/fi";
 
@@ -61,12 +61,11 @@ export default function PortfolioGallery() {
               key={item.id || idx}
               className="group relative h-[360px] lg:h-[420px] w-full overflow-hidden rounded-sm shadow-sm cursor-pointer flex flex-col justify-end"
             >
-              <Image
+              <ResponsiveImage
                 src={item.image || "/projects/residential.jpg"}
                 alt={item.title}
                 fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                quality={75}
+                sizes="(max-width: 767px) calc(100vw - 3rem), (max-width: 1023px) calc(50vw - 36px), (max-width: 1439px) calc(25vw - 38px), 312px"
                 unoptimized={item.image?.startsWith("data:") || item.image?.startsWith("http://") || item.image?.startsWith("https://")}
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
               />

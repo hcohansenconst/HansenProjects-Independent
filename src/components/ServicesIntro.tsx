@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function ServicesIntro() {
   const { content } = useContent();
@@ -12,13 +12,12 @@ export default function ServicesIntro() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {intro.bgImage && (
-          <Image
+          <ResponsiveImage
             src={intro.bgImage}
             alt=""
             fill
             priority
             sizes="100vw"
-            quality={75}
             unoptimized={intro.bgImage.startsWith("data:") || intro.bgImage.startsWith("http://") || intro.bgImage.startsWith("https://")}
             className="object-cover object-center"
           />

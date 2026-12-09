@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function AboutIntro() {
   const { content } = useContent();
@@ -14,13 +14,12 @@ export default function AboutIntro() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           {intro.bgImage && (
-            <Image
+            <ResponsiveImage
               src={intro.bgImage}
               alt=""
               fill
               priority
               sizes="100vw"
-              quality={75}
               unoptimized={intro.bgImage.startsWith("data:") || intro.bgImage.startsWith("http://") || intro.bgImage.startsWith("https://")}
               className="object-cover object-center"
             />
@@ -56,12 +55,11 @@ export default function AboutIntro() {
         <div className="max-w-[1400px] mx-auto px-6 lg:px-10 w-full grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Image */}
           <div className="relative h-[250px] lg:h-[420px] w-full shadow-lg overflow-hidden rounded-sm bg-gray-100">
-            <Image
+            <ResponsiveImage
               src={intro.whoWeAreImage || "/services/interior.jpg"}
               alt={intro.whoWeAreTitle}
               fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              quality={75}
+              sizes="(max-width: 1023px) calc(100vw - 3rem), (max-width: 1439px) calc(50vw - 64px), 636px"
               unoptimized={intro.whoWeAreImage?.startsWith("data:") || intro.whoWeAreImage?.startsWith("http://") || intro.whoWeAreImage?.startsWith("https://")}
               className="object-cover"
             />

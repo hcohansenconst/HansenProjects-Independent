@@ -2,7 +2,7 @@
 
 import { useContent } from "@/context/ContentContext";
 import { getContactHref } from "@/lib/contactLink";
-import Image from "next/image";
+import ResponsiveImage from "./ResponsiveImage";
 
 export default function ServicesParallax() {
   const { content } = useContent();
@@ -11,12 +11,11 @@ export default function ServicesParallax() {
   return (
     <section className="relative py-24 overflow-hidden">
       {parallax.bgImage && (
-        <Image
+        <ResponsiveImage
           src={parallax.bgImage}
           alt=""
           fill
           sizes="100vw"
-          quality={70}
           unoptimized={parallax.bgImage.startsWith("data:") || parallax.bgImage.startsWith("http://") || parallax.bgImage.startsWith("https://")}
           className="object-cover object-center"
         />

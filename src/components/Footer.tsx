@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useContent } from "@/context/ContentContext";
+import ResponsiveImage from "./ResponsiveImage";
 import { FiPhone, FiMail, FiMapPin, FiInstagram } from "react-icons/fi";
 
 export default function Footer() {
@@ -16,10 +17,14 @@ export default function Footer() {
           {/* Col 1: Brand Info */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-3 group">
-              <img
+              <ResponsiveImage
                 src={branding.logoUrl || "/logo-hansen.png"}
                 alt="Logo"
                 className="h-9 w-auto object-contain brightness-0 invert"
+                width={441}
+                height={483}
+                sizes="33px"
+                loading="lazy"
               />
               <div className="flex flex-col">
                 <span className="text-2xl font-bold tracking-widest text-[#dbae6b] uppercase leading-none font-serif">
